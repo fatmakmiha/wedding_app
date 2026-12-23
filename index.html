@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Noces &amp; Sens — La marketplace du mariage</title>
+  <meta name="description" content="Tous vos prestataires de mariage réunis en un seul endroit. Selon vos envies, votre région et votre budget." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Inter:wght@300;400;500;600&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ===== Navigation ===== -->
+  <header class="nav" id="nav">
+    <a class="nav__logo" href="#hero">
+      <span class="nav__logo-mark">N&amp;S</span>
+      <span class="nav__logo-name">Noces &amp; Sens</span>
+    </a>
+    <nav class="nav__links" id="navLinks">
+      <a href="#univers">L'Univers</a>
+      <a href="#prestataires">Prestataires</a>
+      <a href="#galerie">Galerie</a>
+      <a href="#temoignages">Témoignages</a>
+      <a href="#modele">Modèle</a>
+      <a href="#roadmap">Roadmap</a>
+      <a href="prestataire.html" class="nav__demo">Exemple prestataire ↗</a>
+      <a href="#contact" class="nav__cta">Demander une démo</a>
+    </nav>
+    <button class="nav__burger" id="burger" aria-label="Menu" aria-expanded="false">
+      <span></span><span></span>
+    </button>
+  </header>
+
+  <!-- ===== Hero ===== -->
+  <section class="hero" id="hero">
+    <div class="hero__bg" role="img" aria-label="Cérémonie de mariage au coucher du soleil"></div>
+    <div class="hero__overlay"></div>
+    <div class="hero__content">
+      <p class="hero__eyebrow reveal">Marketplace du mariage · Depuis 2025</p>
+      <h1 class="hero__title reveal">Le plus beau jour de votre vie mérite une organisation <em>sans compromis</em>.</h1>
+      <p class="hero__subtitle reveal">Tous vos prestataires de mariage réunis en un seul endroit. Selon vos envies, votre région et votre budget.</p>
+      <a href="#univers" class="btn btn--light reveal">Découvrir notre univers</a>
+    </div>
+    <a class="hero__scroll" href="#univers" aria-label="Défiler vers le bas">
+      <span></span>
+    </a>
+  </section>
+
+  <!-- ===== Univers ===== -->
+  <section class="section univers" id="univers">
+    <div class="section__inner">
+      <p class="eyebrow reveal">L'Univers</p>
+      <h2 class="section__title reveal">Le mariage,<br /><em>recomposé</em> pour vous.</h2>
+      <div class="univers__grid">
+        <div class="univers__text reveal">
+          <p>Noces &amp; Sens est né d'un constat simple : organiser son mariage reste l'une des expériences les plus exigeantes — et les plus éloignées de la beauté du jour J.</p>
+          <p>Nous avons créé une plateforme qui réunit <strong>des milliers de prestataires indépendants</strong> — photographes, fleuristes, traiteurs, lieux, stylistes — et qui les rend accessibles à tous les budgets, partout en France.</p>
+          <p>Pas de prestataire imposé, pas de forfait opaque : <strong>vous composez votre mariage comme vous le souhaitez</strong>, avec des avis vérifiés, des prix transparents et un accompagnement humain à chaque étape.</p>
+        </div>
+        <div class="univers__stats reveal">
+          <div class="stat"><span class="stat__num">1 200+</span><span class="stat__label">prestataires vérifiés</span></div>
+          <div class="stat"><span class="stat__num">340</span><span class="stat__label">régions couvertes</span></div>
+          <div class="stat"><span class="stat__num">12</span><span class="stat__label">catégories d'experts</span></div>
+          <div class="stat"><span class="stat__num">98 %</span><span class="stat__label">de couples satisfaits</span></div>
+        </div>
+      </div>
+      <div class="univers__quote reveal">
+        <blockquote>« L'élégance n'est pas une question de budget.<br />C'est une question d'accès. »</blockquote>
+        <cite>— L'équipe Noces &amp; Sens</cite>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Prestataires ===== -->
+  <section class="section prestataires" id="prestataires">
+    <div class="section__inner">
+      <p class="eyebrow reveal">Prestataires</p>
+      <h2 class="section__title reveal">Chaque artisan,<br /><em>à sa place</em> dans votre journée.</h2>
+      <p class="section__lead reveal">Une seule recherche, douze univers de talents vérifiés. Comparez les styles, les budgets et les disponibilités en quelques minutes.</p>
+
+      <div class="cats">
+        <a class="cat reveal" href="prestataire.html">
+          <div class="cat__img" style="background-image:url('https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=900&q=80')"></div>
+          <div class="cat__body">
+            <span class="cat__num">01</span>
+            <h3>Lieux &amp; Réceptions</h3>
+            <p>Châteaux, domaines, granges, rooftops : trouvez l'écrin parfait pour votre célébration.</p>
+          </div>
+        </a>
+        <a class="cat reveal" href="#contact">
+          <div class="cat__img" style="background-image:url('https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=900&q=80')"></div>
+          <div class="cat__body">
+            <span class="cat__num">02</span>
+            <h3>Photographie &amp; Vidéo</h3>
+            <p>Reportages cinématiques, portraits d'art, films de mariage : des artistes aux univers variés.</p>
+          </div>
+        </a>
+        <a class="cat reveal" href="#contact">
+          <div class="cat__img" style="background-image:url('https://images.unsplash.com/photo-1465495976277-4387d4b0b4c6?auto=format&fit=crop&w=900&q=80')"></div>
+          <div class="cat__body">
+            <span class="cat__num">03</span>
+            <h3>Fleurs &amp; Décoration</h3>
+            <p>Bouquets d'atelier, arches fleuries, tables dressées : la nature sublimer votre décor.</p>
+          </div>
+        </a>
+        <a class="cat reveal" href="#contact">
+          <div class="cat__img" style="background-image:url('https://images.unsplash.com/photo-1469371670807-013ccf25f16a?auto=format&fit=crop&w=900&q=80')"></div>
+          <div class="cat__body">
+            <span class="cat__num">04</span>
+            <h3>Traiteur &amp; Pâtisserie</h3>
+            <p>Menus de saison, pièces montées d'exception, brunchs et dîners : épicuriens vérifiés.</p>
+          </div>
+        </a>
+        <a class="cat reveal" href="#contact">
+          <div class="cat__img" style="background-image:url('https://images.unsplash.com/photo-1591604466107-ec97de577aff?auto=format&fit=crop&w=900&q=80')"></div>
+          <div class="cat__body">
+            <span class="cat__num">05</span>
+            <h3>Robe, Coiffure &amp; Maquillage</h3>
+            <p>Créatrices de robes, coiffeurs et maquilleurs qui subliment votre plus beau jour.</p>
+          </div>
+        </a>
+        <a class="cat reveal" href="#contact">
+          <div class="cat__img" style="background-image:url('https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&w=900&q=80')"></div>
+          <div class="cat__body">
+            <span class="cat__num">06</span>
+            <h3>Musique &amp; Animations</h3>
+            <p>Quatuor à cordes, DJ_sets sur-mesure, animateurs : rythme et émotions garanties.</p>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Galerie ===== -->
+  <section class="section galerie" id="galerie">
+    <div class="galerie__head">
+      <p class="eyebrow reveal">Portfolio</p>
+      <h2 class="section__title reveal">Des mariages réels,<br /><em>racontés en images.</em></h2>
+    </div>
+    <div class="galerie__grid">
+      <figure class="galerie__item reveal" style="background-image:url('https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=1100&q=80')"><figcaption>Cocktail au château</figcaption></figure>
+      <figure class="galerie__item reveal" style="background-image:url('https://images.unsplash.com/photo-1522673607200-164d1b6ce486?auto=format&fit=crop&w=1100&q=80')"><figcaption>Les mariés, un après-midi d'été</figcaption></figure>
+      <figure class="galerie__item reveal" style="background-image:url('https://images.unsplash.com/photo-1465495976277-4387d4b0b4c6?auto=format&fit=crop&w=1100&q=80')"><figcaption>Détails &amp; textures</figcaption></figure>
+      <figure class="galerie__item reveal" style="background-image:url('https://images.unsplash.com/photo-1529636798458-92182e662485?auto=format&fit=crop&w=1100&q=80')"><figcaption>Cérémonie au crépuscule</figcaption></figure>
+      <figure class="galerie__item reveal" style="background-image:url('https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1100&q=80')"><figcaption>Premier regard</figcaption></figure>
+      <figure class="galerie__item reveal" style="background-image:url('https://images.unsplash.com/photo-1532712938310-34cb3982ef74?auto=format&fit=crop&w=1100&q=80')"><figcaption>Sourires &amp; larmes de joie</figcaption></figure>
+    </div>
+  </section>
+
+  <!-- ===== Comment ça marche ===== -->
+  <section class="section process" id="processus">
+    <div class="section__inner">
+      <p class="eyebrow reveal">Le déroulé</p>
+      <h2 class="section__title reveal">Votre mariage,<br /><em>en trois temps.</em></h2>
+      <div class="process__steps">
+        <div class="step reveal">
+          <span class="step__num">I</span>
+          <h3>Décrivez votre projet</h3>
+          <p>Date, lieu, ambiance, budget : en quelques minutes, votre vision prend forme. Notre algorithme vous oriente vers les prestataires qui vous ressemblent.</p>
+        </div>
+        <div class="step reveal">
+          <span class="step__num">II</span>
+          <h3>Composez votre équipe</h3>
+          <p>Parcourez profils, portfolios et avis vérifiés. Échangez directement, comparez les devis et réservez en ligne — en toute transparence.</p>
+        </div>
+        <div class="step reveal">
+          <span class="step__num">III</span>
+          <h3>Vivez votre journée</h3>
+          <p>Checklist interactive, rappels, coordination douce : nous veillons au bon déroulement pour que vous ne pensiez qu'à vous.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Témoignages ===== -->
+  <section class="section temoignages" id="temoignages">
+    <div class="section__inner">
+      <p class="eyebrow reveal">Ils en parlent mieux que nous</p>
+      <h2 class="section__title reveal">Des couples,<br /><em>entièrement sereins.</em></h2>
+      <div class="temoignages__grid">
+        <blockquote class="temo reveal">
+          <p>« Nous pensions qu'organiser notre mariage demanderait des mois de stress. En réalité, nous avons tout réservé en un week-end — et sous notre budget. »</p>
+          <cite>Emma &amp; Thomas · Mariage en Provence</cite>
+        </blockquote>
+        <blockquote class="temo reveal">
+          <p>« Des prestataires extraordinaires, des prix honnêtes, et une équipe qui répond toujours. Notre journée était magnifique, nous n'avons rien eu à gérer. »</p>
+          <cite>Sofia &amp; Karim · Mariage à Paris</cite>
+        </blockquote>
+        <blockquote class="temo reveal">
+          <p>« En tant que photographe indépendante, la plateforme m'a permis de remplir mon agenda sans démarcher. Professionnelle et respectueuse. »</p>
+          <cite>Claire D. · Photographe de mariage</cite>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Business Model Canvas ===== -->
+  <section class="section modele" id="modele">
+    <div class="section__inner">
+      <p class="eyebrow reveal">Business Model Canvas</p>
+      <h2 class="section__title reveal">Un modèle clair,<br /><em>conçu pour durer.</em></h2>
+
+      <div class="bmc">
+        <div class="bmc__row bmc__row--key">
+          <div class="bmc__cell bmc__cell--partners reveal">
+            <h3>Partenaires clés</h3>
+            <ul>
+              <li>Prestataires indépendants vérifiés</li>
+              <li>Wedding planners &amp; coordinateurs</li>
+              <li>Réservatoires de lieux &amp; domaines</li>
+              <li>Réseaux sociaux &amp; médias mariage</li>
+            </ul>
+          </div>
+          <div class="bmc__cell bmc__cell--activities reveal">
+            <h3>Activités clés</h3>
+            <ul>
+              <li>Développement &amp; amélioration de la plateforme</li>
+              <li>Onboarding &amp; vérification des prestataires</li>
+              <li>Acquisition &amp; fidélisation des couples</li>
+              <li>Support &amp; médiation en cas de litige</li>
+            </ul>
+          </div>
+          <div class="bmc__cell bmc__cell--value reveal">
+            <h3>Proposition de valeur</h3>
+            <p class="bmc__value">Le mariage de vos rêves, sans prise de tête ni prise de risque.</p>
+            <ul>
+              <li>Tous les prestataires au même endroit</li>
+              <li>Prix transparents, pour tous les budgets</li>
+              <li>Avis vérifiés &amp; profils détaillés</li>
+              <li>Réservation &amp; paiement sécurisés</li>
+              <li>Accompagnement humain de bout en bout</li>
+            </ul>
+          </div>
+          <div class="bmc__cell bmc__cell--resources reveal">
+            <h3>Ressources clés</h3>
+            <ul>
+              <li>Plateforme web &amp; mobile</li>
+              <li>Communauté de prestataires qualifiés</li>
+              <li>Base de contenus &amp; inspiration</li>
+              <li>Équipe produit &amp; service client</li>
+            </ul>
+          </div>
+          <div class="bmc__cell bmc__cell--relations reveal">
+            <h3>Relation client</h3>
+            <ul>
+              <li>Messagerie intégrée couple–prestataire</li>
+              <li>Support dédié &amp; médiation</li>
+              <li>Avis authentifiés post-événement</li>
+              <li>Checklist &amp; rappels personnalisés</li>
+            </ul>
+          </div>
+        </div>
+        <div class="bmc__row bmc__row--segments">
+          <div class="bmc__cell reveal"><h3>Segments clients</h3><ul><li>Couples en préparation de mariage</li><li>Tous budgets, toutes régions</li><li>Prestataires indépendants</li><li>Wedding planners partenaires</li></ul></div>
+          <div class="bmc__cell reveal"><h3>Canaux</h3><ul><li>SEO &amp; contenu éditorial</li><li>Instagram &amp; Pinterest</li><li>Partenariats &amp; presse mariage</li><li>Bouche-à-oreille &amp; parrainage</li></ul></div>
+        </div>
+        <div class="bmc__row bmc__row--money">
+          <div class="bmc__cell bmc__cell--costs reveal">
+            <h3>Structure de coûts</h3>
+            <ul>
+              <li>Développement &amp; infrastructure</li>
+              <li>Marketing &amp; acquisition</li>
+              <li>Masse salariale (produit, support, ops)</li>
+              <li>Paiements &amp; conformité</li>
+            </ul>
+          </div>
+          <div class="bmc__cell bmc__cell--revenue reveal">
+            <h3>Sources de revenus</h3>
+            <ul>
+              <li>Commission sur réservations (8–15 %)</li>
+              <li>Abonnement premium prestataires</li>
+              <li>Prestations mises en avant</li>
+              <li>Outils premium (budget, checklist)</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Roadmap ===== -->
+  <section class="section roadmap" id="roadmap">
+    <div class="section__inner">
+      <p class="eyebrow reveal">Feuille de route</p>
+      <h2 class="section__title reveal">Le plan,<br /><em>étape par étape.</em></h2>
+      <div class="roadmap__grid">
+        <div class="phase reveal">
+          <span class="phase__tag">Phase 1 · MVP</span>
+          <h3>Valider l'offre</h3>
+          <p>Lancement dans 3 régions pilotes, 6 catégories de prestataires, parcours de réservation complet et 100 prestataires fondateurs.</p>
+        </div>
+        <div class="phase reveal">
+          <span class="phase__tag">Phase 2 · Croissance</span>
+          <h3>Étendre la couverture</h3>
+          <p>Extension à l'ensemble du territoire, ouverture de nouvelles catégories, programme de parrainage et partenariat avec des wedding planners.</p>
+        </div>
+        <div class="phase reveal">
+          <span class="phase__tag">Phase 3 · Écosystème</span>
+          <h3>Devenir une référence</h3>
+          <p>Outils de budget et d'organisation avancés, experiences événementielles, et expansion vers d'autres marchés européens.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CTA final ===== -->
+  <section class="cta" id="contact">
+    <div class="cta__inner reveal">
+      <p class="eyebrow eyebrow--light">Rejoignez l'aventure</p>
+      <h2>Prêt à vivre<br /><em>votre plus beau jour ?</em></h2>
+      <p>Couples, prestataires, partenaires : nous serions ravis d'échanger avec vous.</p>
+      <div class="cta__actions">
+        <a href="mailto:bonjour@nocessens.fr" class="btn btn--light">Nous contacter</a>
+        <a href="#modele" class="btn btn--ghost">Voir le modèle économique</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Footer ===== -->
+  <footer class="footer">
+    <div class="footer__inner">
+      <div class="footer__brand">
+        <span class="nav__logo-name">Noces &amp; Sens</span>
+        <p>La marketplace du mariage.<br />Élégance accessible, organisation sereine.</p>
+      </div>
+      <div class="footer__cols">
+        <div>
+          <h4>Plateforme</h4>
+          <a href="#prestataires">Prestataires</a>
+          <a href="#galerie">Inspirations</a>
+          <a href="#processus">Comment ça marche</a>
+        </div>
+        <div>
+          <h4>Entreprise</h4>
+          <a href="#modele">Modèle économique</a>
+          <a href="#roadmap">Feuille de route</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </div>
+      <p class="footer__legal">© 2026 Noces &amp; Sens — Présentation projet. Tous droits réservés.</p>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
